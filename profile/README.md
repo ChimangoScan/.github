@@ -90,7 +90,7 @@ a result instead of trusting it.
 The highest-exposure study has a page of its own, with the mechanism, the numbers and the PDF.
 
 <p align="center">
-  <a href="https://chimangoscan.github.io/chimangoscan-page/">
+  <a href="https://chimangoscan.github.io/">
     <img src="assets/chimangoscan-page.png" alt="Project page of the highest-exposure Docker Hub study" width="720">
   </a>
 </p>
